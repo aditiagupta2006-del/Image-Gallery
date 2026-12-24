@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Image Gallery</h1>
+
+    <div class="filters">
+        <button class="active" onclick="filterImages('all')" aria-pressed="true">All</button>
+        <button onclick="filterImages('nature')" aria-pressed="false">Nature</button>
+        <button onclick="filterImages('city')" aria-pressed="false">City</button>
+        <button onclick="filterImages('animals')" aria-pressed="false">Animals</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=700"
+             data-category="nature" alt="Nature">
+
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=700"
+             data-category="city" alt="City">
+
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=700"
+             data-category="animals" alt="Dog">
+
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700"
+             data-category="nature" alt="Forest">
+
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700"
+             data-category="city" alt="City Night">
+
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=700"
+             data-category="animals" alt="Puppy">
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <button onclick="changeImage(-1)">❮</button>
+        <img id="largeImage" src="" alt="Selected image">
+        <button onclick="changeImage(1)">❯</button>
+        <button class="close" onclick="closeLightbox()">×</button>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
